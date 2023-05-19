@@ -26,6 +26,9 @@ git fetch
 
 # ブランチを切り替える
 git switch <branch_name>
+
+# 直前のコミットを修正する
+git commit --amend
 ```
 
 ## 閲覧系
