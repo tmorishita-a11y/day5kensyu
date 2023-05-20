@@ -25,11 +25,23 @@ Gitでのチーム開発の練習用リポジトリです。
 その練習をしてみましょう。
 
 1. リモートリポジトリから最新の履歴を取得
-2. ブランチを作業対象のブランチ(`feature/take-on-practice`)に切り替える
+2. カレントブランチを作業対象のブランチ(`feature/take-on-practice`)に切り替える
 3. take-on.mdを編集する
 4. コミットを追加する。
 5. GitLabにプッシュする。
 6. `https://gitlab.com/digeon-inc/training/git-practice/-/merge_requests/2`にコミットが追加されていることを確認する。
+
+## 練習3: コンフリクトの解消
+
+枕草子の変更が衝突したというシチュエーションです。
+
+1. リモートリポジトリから最新の履歴を取得
+2. カレントブランチを`feature/add-autumn`にする
+3. `feature/conflict-<your_name>`という名前で新しいブランチを作成する。
+4. `git merge feature/add-summer`を実行し、別ブランチのコミットをカレントブランチに取り込む
+5. コンフリクトを解消する
+6. `feature/conflict-<your_name>`をGitLabにpushする
+7. 社員にpushした旨を連絡する
 
 ## 一言
 
