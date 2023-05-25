@@ -37,7 +37,7 @@ Gitでのチーム開発の練習用リポジトリです。
 
 1. リモートリポジトリから最新の履歴を取得
 2. カレントブランチを`feature/add-autumn`にする
-3. `feature/conflict-<your_name>`という名前で新しいブランチを作成する。
+3. `feature/conflict-<your_name>`という名前で新しいブランチを作成し、カレントブランチを`feature/conflict-<your_name>`にする。
 4. `git merge feature/add-summer`を実行し、別ブランチのコミットをカレントブランチに取り込む
 5. コンフリクトを解消する
 6. `feature/conflict-<your_name>`をGitLabにpushする
