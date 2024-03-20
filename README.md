@@ -29,7 +29,7 @@ Gitでのチーム開発の練習用リポジトリです。
 3. take-on.mdを編集する
 4. コミットを追加する。
 5. GitLabにプッシュする。
-6. `https://gitlab.com/digeon-inc/training/git-practice/-/merge_requests/18`にコミットが追加されていることを確認する。
+6. `https://gitlab.com/digeon-inc/training/git-practice/-/merge_requests/58`にコミットが追加されていることを確認する。
 
 ## 練習3: コンフリクトの解消
 
