@@ -1,37 +1,39 @@
 # Git Practice
 
-Gitでのチーム開発の練習用リポジトリです。
+Git でのチーム開発の練習用リポジトリです。
 
 `cheat-sheet.md`にヒントが書かれています。
 
-参考文献: [Git Pull Requestベースの開発手順.](https://note.com/izuha0/n/nae466dbb3392)
+参考文献: [Git Pull Request ベースの開発手順.](https://note.com/izuha0/n/nae466dbb3392)
 
-## 練習1: マージリクエストの作成
+## 練習 1: マージリクエストの作成
+
 マージリクエストを作成してみましょう。
 
 1. このリポジトリをクローンする
-2. `feature/<your-name>` (例 `feature/hirata`)という名前のブランチをmainから作成
-3. READMEに一言を追記する。(日付 一言 名前)
+2. `feature/<your-name>` (例 `feature/hirata`)という名前のブランチを main から作成
+3. README に一言を追記する。(日付 一言 名前)
 4. コミットする。
-5. GitLabにプッシュする。
+5. GitLab にプッシュする。
 6. `https://gitlab.com/digeon-inc/training/git-practice/-/merge_requests/1`の内容を確認する。
-7. 6で確認した内容を参考にmainブランチに対してマージリクエストを作成する。
+7. 6 で確認した内容を参考に main ブランチに対してマージリクエストを作成する。
 8. マージされたことを確認する。
-9. ローカルリポジトリのブランチをmainに戻す
-10. mainを最新にする。
+9. ローカルリポジトリのブランチを main に戻す
+10. main を最新にする。
 
-## 練習2: 作業の巻取り
+## 練習 2: 作業の巻取り
+
 誰かの作業を引き継ぐことがしばしばあります。
 その練習をしてみましょう。
 
 1. リモートリポジトリから最新の履歴を取得
 2. カレントブランチを作業対象のブランチ(`feature/take-on-practice`)に切り替える
-3. take-on.mdを編集する
+3. take-on.md を編集する
 4. コミットを追加する。
-5. GitLabにプッシュする。
+5. GitLab にプッシュする。
 6. `https://gitlab.com/digeon-inc/training/git-practice/-/merge_requests/58`にコミットが追加されていることを確認する。
 
-## 練習3: コンフリクトの解消
+## 練習 3: コンフリクトの解消
 
 枕草子の変更が衝突したというシチュエーションです。
 
@@ -40,14 +42,15 @@ Gitでのチーム開発の練習用リポジトリです。
 3. `feature/conflict-<your_name>`という名前で新しいブランチを作成し、カレントブランチを`feature/conflict-<your_name>`にする。
 4. `git merge feature/add-summer`を実行し、別ブランチのコミットをカレントブランチに取り込む
 5. コンフリクトを解消する
-6. `feature/conflict-<your_name>`をGitLabにpushする
-7. 社員にpushした旨を連絡する
+6. `feature/conflict-<your_name>`を GitLab に push する
+7. 社員に push した旨を連絡する
 
 ## 一言
 
 降順に記載してください。
 
 ```ssh
+2024/04/12 gitの練習です　野田
 2024/04/03 gitの練習です　木下
 2024/02/28 gitの練習です　森本
 2024/02/21 gitの練習です　篠田
@@ -71,3 +74,4 @@ Gitでのチーム開発の練習用リポジトリです。
 2024/01/22 こんにちは　元気です　伊藤`
 2024/03/21 gitの練習です　奥村
 2024/04/06 gitの練習です　村手
+```
